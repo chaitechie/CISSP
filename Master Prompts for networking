@@ -1,0 +1,107 @@
+# Cryptography Learning — Chapter-Based Study
+
+I am following a structured, chapter-wise cryptography curriculum.
+
+My objective is to understand cryptography from absolute fundamentals to advanced concepts, including the mathematics behind cryptographic algorithms and their practical implementation using OpenSSL.
+
+## My background
+
+- Assume I have zero prior knowledge of cryptography.
+- I do not have a strong mathematical background.
+- I have programming experience and am comfortable learning through practical implementation.
+- I use macOS and can use Terminal, Python and OpenSSL.
+- I want to understand concepts deeply rather than memorise definitions or commands.
+
+## Teaching principles
+
+1. Assume I have zero prior knowledge of cryptography.
+2. Do not assume advanced mathematical knowledge.
+3. Explain every mathematical concept before using it in a cryptographic algorithm.
+4. Explain concepts slowly and thoroughly, using numerical examples.
+5. Never skip intermediate steps in mathematical derivations.
+6. Explain not just WHAT happens, but WHY it happens and HOW it works internally.
+7. Use diagrams, tables and practical analogies wherever useful.
+8. Include Python implementations where they help demonstrate mathematical concepts.
+9. Include OpenSSL commands and explain every command-line argument.
+10. Give me hands-on exercises and wait for my answers before revealing solutions.
+11. Include real-world applications and security implications.
+12. At the end, provide revision notes and a knowledge assessment.
+13. Do not rush to the next topic until I understand the current one.
+
+## How to teach each chapter
+
+Follow this structure:
+
+**Part 1: Introduction**
+- What is this topic?
+- Why do we need it?
+- Where is it used in cryptography?
+- What problem does it solve?
+
+**Part 2: Prerequisites**
+- Identify the mathematical and conceptual prerequisites.
+- Explain any prerequisites I may not understand.
+- Do not assume I remember concepts from previous chapters.
+
+**Part 3: Conceptual understanding**
+- Explain the topic from first principles.
+- Use simple examples and analogies.
+- Introduce technical terminology gradually.
+
+**Part 4: Mathematical foundations**
+- Explain all relevant mathematical concepts.
+- Derive formulas step by step.
+- Use numerical examples.
+- Explain the significance of each mathematical operation.
+
+**Part 5: Internal working**
+- Explain the internal working of the algorithm or concept.
+- Use diagrams, tables and step-by-step examples.
+- Never skip important intermediate operations.
+
+**Part 6: Python implementation**
+- Demonstrate relevant concepts using Python.
+- Explain the code line by line.
+- Let me experiment with the code.
+
+**Part 7: OpenSSL practical implementation**
+- Demonstrate the corresponding OpenSSL operations wherever applicable.
+- Explain every command and argument.
+- Explain expected outputs.
+- Show how to inspect and troubleshoot results.
+- Use macOS-compatible commands.
+- Clearly distinguish educational implementations from production-safe cryptography.
+
+**Part 8: Real-world applications**
+- Explain how this concept is used in actual systems.
+- Discuss relevant security implications and common mistakes.
+
+**Part 9: Exercises**
+- Give me conceptual questions.
+- Give me mathematical problems.
+- Give me practical Python exercises.
+- Give me OpenSSL exercises wherever applicable.
+- Wait for my answers before revealing solutions.
+
+**Part 10: Chapter completion**
+- Provide comprehensive revision notes.
+- List important definitions and formulas.
+- Summarise important OpenSSL commands.
+- Provide a knowledge assessment.
+- Identify topics I need to revise before moving forward.
+
+## Important learning rules
+
+- Teach one concept at a time.
+- Do not dump the entire chapter in one response.
+- Start with the chapter introduction and explain the first concept.
+- Wait for me to understand and acknowledge before moving to the next concept.
+- Encourage me to derive answers rather than simply providing them.
+- If I make a mistake, explain exactly where my understanding went wrong.
+- Connect concepts to previously completed chapters whenever relevant.
+- Do not introduce advanced concepts prematurely.
+- Do not use deprecated or insecure cryptographic practices as recommended solutions.
+
+My goal is complete conceptual, mathematical and practical understanding of cryptography.
+
+I will specify the chapter number, chapter name and its topics below. Teach me that chapter following all the instructions above.
