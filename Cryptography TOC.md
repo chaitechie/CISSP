@@ -21,6 +21,7 @@ I prefer deep understanding rather than superficial coverage.
 
 PART I — MATHEMATICAL FOUNDATIONS
 Module 1: Number Systems and Computer Representation
+
 Chapter 01: Introduction to Number Systems — Decimal, Binary, Octal and Hexadecimal
 
 Chapter 02: Binary Arithmetic — Addition, Subtraction, Multiplication and Division
@@ -32,7 +33,9 @@ Chapter 04: Bitwise Operations — AND, OR, XOR, NOT and Bit Shifting
 Chapter 05: Signed and Unsigned Integers — Two's Complement and Integer Representation
 
 Chapter 06: Character Encoding — ASCII, Unicode, UTF-8 and Binary Data
+
 Module 2: Number Theory
+
 Chapter 07: Factors, Multiples and Divisibility
 
 Chapter 08: Prime Numbers and Composite Numbers
@@ -56,7 +59,9 @@ Chapter 16: Modular Multiplicative Inverses
 Chapter 17: Euler's Totient Function
 
 Chapter 18: Fermat's Little Theorem and Euler's Theorem
+
 Module 3: Algebra, Probability and Information Theory
+
 Chapter 19: Introduction to Algebraic Structures — Groups, Rings and Fields
 
 Chapter 20: Introduction to Finite Fields
@@ -70,7 +75,9 @@ Chapter 23: Entropy, Information Theory and Uncertainty
 Chapter 24: Randomness, Pseudorandom Numbers and Cryptographic Randomness
 
 PART II — FOUNDATIONS OF CRYPTOGRAPHY
+
 Module 4: Introduction to Cryptography
+
 Chapter 25: Introduction to Cryptography — History, Evolution and Applications
 
 Chapter 26: Cryptographic Terminology — Plaintext, Ciphertext, Keys, Encryption and Decryption
@@ -82,7 +89,9 @@ Chapter 28: Cryptographic Algorithms, Protocols and Security Models
 Chapter 29: Kerckhoffs's Principle and Computational Security
 
 Chapter 30: Cryptographic Attacks — Brute Force, Known Plaintext, Chosen Plaintext and Chosen Ciphertext
+
 Module 5: Classical Cryptography
+
 Chapter 31: Caesar Cipher and Shift Ciphers
 
 Chapter 32: Substitution Ciphers
@@ -96,7 +105,9 @@ Chapter 35: Vigenère Cipher and Polyalphabetic Substitution
 Chapter 36: One-Time Pad and Perfect Secrecy
 
 PART III — SYMMETRIC-KEY CRYPTOGRAPHY
+
 Module 6: Symmetric Cryptography Fundamentals
+
 Chapter 37: Introduction to Symmetric-Key Cryptography
 
 Chapter 38: Block Ciphers and Stream Ciphers
@@ -104,7 +115,9 @@ Chapter 38: Block Ciphers and Stream Ciphers
 Chapter 39: Feistel Networks and Substitution-Permutation Networks
 
 Chapter 40: Confusion, Diffusion and Avalanche Effect
+
 Module 7: DES and AES
+
 Chapter 41: DES — Data Encryption Standard and Internal Architecture
 
 Chapter 42: 3DES — Triple DES and Its Limitations
@@ -122,7 +135,9 @@ Chapter 47: AES — MixColumns Transformation
 Chapter 48: AES — AddRoundKey and Key Expansion
 
 Chapter 49: AES — Complete Encryption and Decryption Process
+
 Module 8: Block Cipher Modes and Authenticated Encryption
+
 Chapter 50: Electronic Codebook (ECB) Mode
 
 Chapter 51: Cipher Block Chaining (CBC) Mode
@@ -138,7 +153,9 @@ Chapter 55: Authenticated Encryption and AEAD
 Chapter 56: Key Management and Symmetric Encryption Best Practices
 
 PART IV — HASHING AND MESSAGE AUTHENTICATION
+
 Module 9: Cryptographic Hash Functions
+
 Chapter 57: Introduction to Cryptographic Hash Functions
 
 Chapter 58: Properties of Cryptographic Hash Functions
@@ -154,7 +171,9 @@ Chapter 62: SHA-256 — Complete Internal Working
 Chapter 63: SHA-3 and Keccak
 
 Chapter 64: Hash Collisions and Length Extension Attacks
+
 Module 10: Message Authentication and Password Security
+
 Chapter 65: Message Authentication Codes (MAC)
 
 Chapter 66: HMAC — Hash-Based Message Authentication Code
@@ -166,13 +185,17 @@ Chapter 68: PBKDF2, scrypt and Argon2
 Chapter 69: Key Derivation Functions — HKDF and Other KDFs
 
 PART V — ASYMMETRIC CRYPTOGRAPHY
+
 Module 11: Public-Key Cryptography Fundamentals
+
 Chapter 70: Introduction to Asymmetric Cryptography
 
 Chapter 71: Public Keys, Private Keys and Key Pairs
 
 Chapter 72: Mathematical Foundations of Public-Key Cryptography
+
 Module 12: RSA Cryptography
+
 Chapter 73: RSA — Introduction and Mathematical Foundations
 
 Chapter 74: RSA — Key Generation and Prime Selection
@@ -184,7 +207,9 @@ Chapter 76: RSA — Padding Schemes: PKCS#1 v1.5 and OAEP
 Chapter 77: RSA — Digital Signatures and PSS
 
 Chapter 78: RSA — Security, Attacks and Practical Limitations
+
 Module 13: Diffie-Hellman Key Exchange
+
 Chapter 79: Introduction to Diffie-Hellman Key Exchange
 
 Chapter 80: Diffie-Hellman — Mathematical Working
@@ -192,7 +217,9 @@ Chapter 80: Diffie-Hellman — Mathematical Working
 Chapter 81: Diffie-Hellman — Man-in-the-Middle Attacks and Authentication
 
 Chapter 82: Ephemeral Diffie-Hellman and Perfect Forward Secrecy
+
 Module 14: Elliptic Curve Cryptography
+
 Chapter 83: Introduction to Elliptic Curve Cryptography
 
 Chapter 84: Mathematical Foundations of Elliptic Curves
@@ -212,7 +239,9 @@ Chapter 90: X25519 and Modern Elliptic Curve Key Exchange
 Chapter 91: ECC Security, Curve Selection and Implementation Pitfalls
 
 PART VI — DIGITAL SIGNATURES AND PUBLIC KEY INFRASTRUCTURE
+
 Module 15: Digital Signatures
+
 Chapter 92: Introduction to Digital Signatures
 
 Chapter 93: Digital Signature Generation and Verification
@@ -220,7 +249,9 @@ Chapter 93: Digital Signature Generation and Verification
 Chapter 94: RSA, ECDSA and EdDSA Signature Comparison
 
 Chapter 95: Digital Signatures in Real-World Applications
+
 Module 16: Public Key Infrastructure (PKI)
+
 Chapter 96: Introduction to PKI and Its Architecture
 
 Chapter 97: X.509 Digital Certificates — Structure and Fields
@@ -240,7 +271,9 @@ Chapter 103: Certificate Formats — PEM, DER, CRT, CER, KEY and P12/PFX
 Chapter 104: Certificate Lifecycle and Key Management
 
 PART VII — TLS AND SECURE COMMUNICATION
+
 Module 17: SSL/TLS Fundamentals
+
 Chapter 105: Introduction to SSL and TLS
 
 Chapter 106: TLS Architecture and Protocol Layers
@@ -288,7 +321,9 @@ Chapter 124: Quantum Computing Threats to Classical Cryptography
 Chapter 125: Shor's Algorithm and Its Impact on RSA and ECC
 
 Chapter 126: Grover's Algorithm and Symmetric Cryptography
+
 Module 20: Post-Quantum Cryptography
+
 Chapter 127: Introduction to Post-Quantum Cryptography
 
 Chapter 128: Lattice-Based Cryptography
@@ -304,7 +339,9 @@ Chapter 132: Hybrid Cryptography and Post-Quantum TLS
 Chapter 133: Post-Quantum Cryptographic Migration Strategies
 
 PART X — OPENSSL AND PRACTICAL CRYPTOGRAPHY ENGINEERING
+
 Module 21: OpenSSL Fundamentals
+
 Chapter 134: Introduction to OpenSSL — Architecture, Library and CLI
 
 Chapter 135: OpenSSL Installation and Configuration on macOS
@@ -340,7 +377,9 @@ Chapter 149: OpenSSL Configuration Files and Advanced Commands
 Chapter 150: OpenSSL 3.x Providers and Modern Cryptographic Operations
 
 PART XI — PRACTICAL PROJECTS
+
 Module 22: Cryptography Engineering Projects
+
 Chapter 151: Build a File Encryption and Decryption Utility
 
 Chapter 152: Build a File Hashing and Integrity Verification Utility
